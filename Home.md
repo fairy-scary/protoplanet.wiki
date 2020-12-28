@@ -1,4 +1,4 @@
-Welcome to Protoplanet🪐, an Etsy-killer by Autumn Wiggins. Starting out here with a database schema, view mock-ups, forms, and component sketches. Drawings are created on an iPad Pro with Procreate. 
+Welcome to Protoplanet🪐, an Etsy clone by Autumn Wiggins. Starting out here with a database schema, view mock-ups, forms, and component sketches. Drawings are created on an iPad Pro with Procreate. 
 
 ### Database Schema
 ![Database](./images/database.PNG)
@@ -24,3 +24,5 @@ Based on size/type option chosen in Add Post
 ![Fave Shops](./images/favoritesindex.PNG)
 ### Order List Components for Shops and Users
 ![Order List Components](./images/orderlistcomponents.PNG)
+### Associations Sketch
+![Associations Sketch](./images/relationships.PNG)
