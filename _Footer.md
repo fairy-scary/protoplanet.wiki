@@ -1,0 +1,1 @@
+- App Academy September 2020 Cohort Solo React Project
