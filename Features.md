@@ -8,8 +8,10 @@ Same for all user favorite feeds and Continents, query-specific
 ![Feed](./images/feed.PNG)
 ### Menus for Logged in User and Cart
 ![Menus](./images/menus.PNG)
+### Crreate Shop Form 
+![Shop](./images/createshop.PNG)
 ### Add Post Form for Shop
-![](./images/newpost.PNG)
+![Post](./images/newpost.PNG)
 ### Add Products to Post Forms 
 Based on size/type option chosen in Add Post
 ![Add Slideshow](./images/slideshowproductsform.PNG)
